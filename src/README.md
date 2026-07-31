@@ -11,7 +11,7 @@ bgImage: /default.jpg
 heroText: Minhat 博客
 heroFullScreen: true
 # 置副标题
-tagline: 陈年代码无BUG，凡有不妥皆特性！
+tagline: <p>陈年代码无BUG，凡有不妥皆特性！</p><p>还好我身经百战，什么苦都吃过！<p>
 footer: 自定义你的页脚文字
 date: 2026-07-11
 ---
